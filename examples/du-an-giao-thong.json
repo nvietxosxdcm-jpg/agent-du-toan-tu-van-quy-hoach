@@ -1,0 +1,13 @@
+{"du_an":{"ten":"Ví dụ: Đầu tư xây dựng tuyến đường X","chu_dau_tu":"(tên chủ đầu tư)","don_vi_tu_van":"(tên đơn vị tư vấn)","dia_diem":"(địa điểm)","gia_dinh":["Số liệu trong ví dụ chỉ để minh họa, không phải dự án thật"]},
+ "ngay_lap":"2027-01-05","giai_doan":"du_toan","thue_gtgt":0.1,
+ "hang_muc":[
+  {"loai":"dinh_muc","ten":"Lập báo cáo nghiên cứu khả thi","bang":"2.3","hang":"giao_thong","gia_tri_xd":120000000000,"gia_tri_tb":5000000000},
+  {"loai":"thiet_ke_hai_buoc","ten":"Thiết kế công trình đường cấp II","loai_cong_trinh":"giao_thong","cap":"II","gia_tri_xd":120000000000},
+  {"loai":"dinh_muc","ten":"Thẩm tra dự toán xây dựng","bang":"2.20","hang":"giao_thong","gia_tri_xd":120000000000},
+  {"loai":"chuyen_gia","ten":"Điều chỉnh báo cáo nghiên cứu khả thi","quy_dinh":"TT36","ly_do_chuyen_gia":"Chi phí điều chỉnh báo cáo xác định bằng dự toán (khoản 2.8 mục 2 Chương II Phụ lục VIII TT 38/2026/TT-BXD)","du_phong":0.05,
+   "chuyen_gia":[
+    {"ten":"Chủ nhiệm","trinh_do":"Đại học, từ 15 năm","muc":1,"so_nguoi":1,"thoi_gian":1.5},
+    {"ten":"Kỹ sư cầu đường","trinh_do":"Đại học, 5 đến dưới 10 năm","muc":3,"so_nguoi":2,"thoi_gian":26,"don_vi":"ngày"},
+    {"ten":"Kỹ sư kinh tế xây dựng","trinh_do":"Đại học, 5 đến dưới 10 năm","muc":3,"so_nguoi":1,"thoi_gian":1,"luong_thang":36000000}],
+   "chi_phi_khac":[{"ten":"In ấn, giao nộp hồ sơ","don_vi":"bộ","khoi_luong":10,"don_gia":1500000,"co_so":"Báo giá (cập nhật)"}]}],
+ "gia_chao":{"ty_le_giam":0.05}}

@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+vi-du-ket-qua/
+ket-qua/
+*.zip
+.env*

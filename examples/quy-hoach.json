@@ -1,0 +1,7 @@
+{"du_an":{"ten":"Ví dụ: Các hạng mục quy hoạch"},"ngay_lap":"2027-01-05","thue_gtgt":0.1,
+ "hang_muc":[
+  {"loai":"dinh_muc","ten":"Lập quy hoạch chung đô thị 3.000 ha","bang":"QH1","hang":"lap_quy_hoach","quy_mo":3000,"mat_do":1200,"he_so":[{"k":1.1,"ly_do":"Lập hồ sơ theo cơ sở dữ liệu GIS (khoản 4 Điều 6 TT 17/2025/TT-BXD)"}]},
+  {"loai":"dinh_muc","ten":"Lập nhiệm vụ quy hoạch chung đô thị 3.000 ha","bang":"QH1","hang":"lap_nhiem_vu","quy_mo":3000,"mat_do":1200},
+  {"loai":"dinh_muc","ten":"Lập quy hoạch tổng mặt bằng 15 ha","bang":"QH6","hang":"lap_quy_hoach","quy_mo":15,"ty_le":0.65,"ly_do_ty_le":"Quy hoạch tổng mặt bằng bằng 65% quy hoạch chi tiết (khoản 3 Điều 6 TT 17/2025/TT-BXD)"},
+  {"loai":"chuyen_gia","ten":"Lập quy hoạch tỉnh (tỉnh giả định)","quy_dinh":"TT36BTC","quy_hoach":{"cap":"tinh","dan_so_nghin":2100,"dien_tich_km2":12000,"grdp_ty":180000,"k1":1.05},"chi_phi_khac":[{"ten":"Hội nghị, hội thảo lấy ý kiến","don_vi":"cuộc","khoi_luong":3,"don_gia":30000000,"co_so":"TT 40/2017/TT-BTC, sửa đổi bởi TT 12/2025/TT-BTC"}]},
+  {"loai":"khoan","ten":"Làm mô hình quy hoạch tỷ lệ 1/500 (4 m2)","khoi_luong":4,"don_gia":75240000,"can_cu":"Bảng số 9 TT 17/2025/TT-BXD"}]}

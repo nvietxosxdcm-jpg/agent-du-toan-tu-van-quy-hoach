@@ -1,0 +1,197 @@
+{
+ "du_an": {
+  "ten": "Ví dụ: Kế hoạch phát triển đô thị xã A đến năm 2030",
+  "chu_dau_tu": "UBND xã A",
+  "don_vi_tu_van": "(tên đơn vị tư vấn)",
+  "gia_dinh": [
+   "Nhân sự, ngày công, đơn giá trong ví dụ là số giả định để minh họa"
+  ]
+ },
+ "ngay_lap": "2026-12-25",
+ "thue_gtgt": 0.08,
+ "hang_muc": [
+  {
+   "loai": "chuyen_gia",
+   "ten": "Lập kế hoạch phát triển đô thị",
+   "quy_dinh": "TT16",
+   "ly_do_chuyen_gia": "Khoản 1 Điều 3 Thông tư 16/2026/TT-BXD quy định chi phí này xác định bằng dự toán",
+   "ty_le_quan_ly": 0.5,
+   "ngay_cong": {
+    "nhan_su": [
+     {
+      "ma": "CN",
+      "ten": "Chủ nhiệm",
+      "trinh_do": "Đại học, từ 15 năm",
+      "muc": 1,
+      "so_nguoi": 1,
+      "don_gia_cong": 2000000
+     },
+     {
+      "ma": "CM3",
+      "ten": "Chuyên viên chính",
+      "trinh_do": "Đại học, 5 đến dưới 10 năm",
+      "muc": 3,
+      "so_nguoi": 2,
+      "don_gia_cong": 1300000
+     },
+     {
+      "ma": "CM4",
+      "ten": "Chuyên viên",
+      "trinh_do": "Đại học, dưới 5 năm",
+      "muc": 4,
+      "so_nguoi": 1,
+      "don_gia_cong": 900000
+     }
+    ],
+    "nhom": [
+     {
+      "ten": "Khảo sát, thu thập số liệu",
+      "viec": [
+       {
+        "ten": "Khảo sát thực địa, thu thập số liệu",
+        "ngay": {
+         "CN": 8,
+         "CM3": 10,
+         "CM4": 10
+        }
+       }
+      ]
+     },
+     {
+      "ten": "Lập nội dung kế hoạch",
+      "viec": [
+       {
+        "ten": "Căn cứ, phạm vi, sự cần thiết",
+        "ngay": {
+         "CN": 1,
+         "CM3": 2,
+         "CM4": 2
+        }
+       },
+       {
+        "ten": "Đánh giá hiện trạng phát triển đô thị",
+        "ngay": {
+         "CN": 3,
+         "CM3": 8,
+         "CM4": 8
+        }
+       },
+       {
+        "ten": "Chỉ tiêu và danh mục dự án",
+        "ngay": {
+         "CN": 4,
+         "CM3": 8,
+         "CM4": 6
+        }
+       },
+       {
+        "ten": "Lộ trình thực hiện",
+        "ngay": {
+         "CN": 4,
+         "CM3": 6,
+         "CM4": 4
+        }
+       },
+       {
+        "ten": "Nguồn lực và giải pháp",
+        "ngay": {
+         "CN": 4,
+         "CM3": 6,
+         "CM4": 4
+        }
+       },
+       {
+        "ten": "Phụ lục, bảng biểu",
+        "ngay": {
+         "CN": 1,
+         "CM3": 4,
+         "CM4": 8
+        }
+       }
+      ]
+     },
+     {
+      "ten": "Báo cáo, tiếp thu, hoàn thiện",
+      "viec": [
+       {
+        "ten": "Tiếp thu góp ý của các cơ quan",
+        "ngay": {
+         "CN": 3,
+         "CM3": 4
+        }
+       },
+       {
+        "ten": "Báo cáo các cấp có thẩm quyền",
+        "ngay": {
+         "CN": 4,
+         "CM3": 4
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "chi_phi_khac": [
+    {
+     "ten": "Thuê xe khảo sát",
+     "don_vi": "xe × ngày",
+     "khoi_luong": 1,
+     "so_lan": 6,
+     "don_gia": 1800000,
+     "co_so": "Số giả định; thay bằng báo giá hoặc chế độ chi"
+    },
+    {
+     "ten": "Công tác phí khảo sát",
+     "don_vi": "người × ngày",
+     "khoi_luong": 4,
+     "so_lan": 6,
+     "don_gia": 400000,
+     "co_so": "Số giả định; thay bằng báo giá hoặc chế độ chi"
+    },
+    {
+     "ten": "Thuê xe đi báo cáo",
+     "don_vi": "xe × chuyến",
+     "khoi_luong": 1,
+     "so_lan": 2,
+     "don_gia": 1800000,
+     "co_so": "Số giả định; thay bằng báo giá hoặc chế độ chi"
+    },
+    {
+     "ten": "Văn phòng phẩm",
+     "don_vi": "tháng",
+     "khoi_luong": 3,
+     "so_lan": 1,
+     "don_gia": 2000000,
+     "co_so": "Số giả định; thay bằng báo giá hoặc chế độ chi"
+    },
+    {
+     "ten": "In hồ sơ",
+     "don_vi": "bộ",
+     "khoi_luong": 10,
+     "so_lan": 1,
+     "don_gia": 300000,
+     "co_so": "Số giả định; thay bằng báo giá hoặc chế độ chi"
+    },
+    {
+     "ten": "Khấu hao máy tính",
+     "don_vi": "máy × tháng",
+     "khoi_luong": 3,
+     "so_lan": 3,
+     "don_gia": 300000,
+     "co_so": "Số giả định; thay bằng báo giá hoặc chế độ chi"
+    }
+   ]
+  },
+  {
+   "loai": "khoan",
+   "ten": "Hội nghị, báo cáo các cấp (chủ đầu tư tổ chức)",
+   "don_gia": 20000000,
+   "thue_gtgt": 0,
+   "chu_dau_tu_chi": true,
+   "can_cu": "Nghị quyết của HĐND tỉnh về mức chi hội nghị"
+  }
+ ],
+ "gia_chao": {
+  "ty_le_giam": 0.03
+ }
+}
